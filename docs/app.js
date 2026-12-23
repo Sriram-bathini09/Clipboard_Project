@@ -1,5 +1,5 @@
 const base = "/Clipboard_Project/";
-const page = document.queryElementById("page");
+const page = document.getElementById("page");
 const sidebar = document.getElementById("sidebar");
 const sidebarToggle = document.getElementById("sidebarToggle");
 const themeToggle = document.getElementById("themeToggle");
@@ -14,7 +14,13 @@ const sampleItems = [
 ];
 
 const storedItems = localStorage.getItem("smartClipboardDemoItems");
-let items = storedItems ? JSON.parse(storedItems) : sampleItems;
+let items = sampleItems;
+try {
+  items = storedItems ? JSON.parse(storedItems) : sampleItems;
+  if (!Array.isArray(items)) items = sampleItems;
+} catch {
+  items = sampleItems;
+}
 let currentPage = "dashboard";
 
 function saveItems() {
