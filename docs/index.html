@@ -13,73 +13,73 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main class="shell">
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="brand" href="./" aria-label="Smart Clipboard home">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <button class="sidebar-logo" id="sidebarLogo" aria-label="Go to Dashboard" title="Home">
           <img src="./assets/logo.png" alt="" />
-          <span>Smart Clipboard</span>
-        </a>
-        <a class="github-link" href="https://github.com/Sriram-bathini09/Clipboard_Project">
-          View source
-        </a>
-      </nav>
+        </button>
+        <div class="sidebar-brand">
+          <strong>Smart Clipboard</strong>
+          <span>2.0</span>
+        </div>
 
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Local-first desktop productivity</p>
-          <h1>Your clipboard, organized.</h1>
-          <p class="lede">
-            Capture, search, categorize, pin, and copy your clipboard history with
-            a fast PySide6 desktop experience.
-          </p>
-          <div class="actions">
-            <a class="primary" href="./#install">Get started</a>
-            <a class="secondary" href="https://github.com/Sriram-bathini09/Clipboard_Project">
-              Open GitHub
-            </a>
-          </div>
-        </div>
-        <div class="preview" aria-label="Smart Clipboard feature preview">
-          <div class="preview-bar">
-            <span></span><span></span><span></span>
-            <b>Smart Clipboard</b>
-          </div>
-          <div class="preview-body">
-            <aside>
-              <i class="active"></i><i></i><i></i><i></i>
-            </aside>
-            <div class="preview-content">
-              <div class="preview-heading"></div>
-              <div class="cards">
-                <div><small>TEXT</small><strong>Project notes</strong><p>Copy and organize frequently used text.</p></div>
-                <div><small>IMAGE</small><strong>Saved image</strong><p>Find visual clipboard items quickly.</p></div>
-                <div><small>LINK</small><strong>Useful URL</strong><p>Keep important links close at hand.</p></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        <div class="nav-section">Workspace</div>
+        <nav class="nav-list" aria-label="Main navigation">
+          <button class="nav-item active" data-page="dashboard" title="Dashboard">
+            <img src="./assets/icons/dashboard.svg" alt="" /><span>Dashboard</span>
+          </button>
+          <button class="nav-item" data-page="clipboard" title="Clipboard History">
+            <img src="./assets/icons/copy.svg" alt="" /><span>Clipboard History</span>
+          </button>
+          <button class="nav-item" data-page="images" title="Image Gallery">
+            <img src="./assets/icons/panel-left.svg" alt="" /><span>Image Gallery</span>
+          </button>
+          <button class="nav-item" data-page="assistant" title="AI Assistant">
+            <img src="./assets/icons/bell.svg" alt="" /><span>AI Assistant</span>
+          </button>
+          <button class="nav-item" data-page="analytics" title="Analytics">
+            <img src="./assets/icons/dashboard.svg" alt="" /><span>Analytics</span>
+          </button>
+          <button class="nav-item" data-page="favorites" title="Favorites">
+            <img src="./assets/icons/pin.svg" alt="" /><span>Favorites</span>
+          </button>
+        </nav>
 
-      <section class="features" aria-labelledby="feature-title">
-        <p class="eyebrow">Built for everyday work</p>
-        <h2 id="feature-title">Everything in one focused workspace</h2>
-        <div class="feature-grid">
-          <article><span>01</span><h3>Smart history</h3><p>Automatically capture and categorize text, links, and images.</p></article>
-          <article><span>02</span><h3>Fast actions</h3><p>Search, copy, pin, preview, and delete items without slowing down.</p></article>
-          <article><span>03</span><h3>Your theme</h3><p>Light and dark themes with accessible, polished desktop UI states.</p></article>
-          <article><span>04</span><h3>AI assistance</h3><p>Optional AI requests with explicit confirmation and secure API key storage.</p></article>
+        <div class="sidebar-bottom">
+          <div class="monitor-status"><span></span> Monitoring</div>
+          <button class="nav-item" data-page="settings" title="Settings">
+            <img src="./assets/icons/settings.svg" alt="" /><span>Settings</span>
+          </button>
         </div>
-      </section>
+      </aside>
 
-      <section class="install" id="install">
-        <div>
-          <p class="eyebrow">Run locally</p>
-          <h2>Desktop application</h2>
-          <p>PySide6 applications do not run inside GitHub Pages. Use these commands to launch the existing Smart Clipboard desktop app.</p>
-        </div>
-        <pre><code>py -m pip install -r requirements.txt
-py main.py</code></pre>
+      <section class="workspace">
+        <header class="topbar">
+          <button class="icon-button" id="sidebarToggle" title="Collapse sidebar" aria-label="Collapse sidebar">
+            <img src="./assets/icons/panel-left.svg" alt="" />
+          </button>
+          <label class="search-box">
+            <img src="./assets/icons/search.svg" alt="" />
+            <input id="searchInput" type="search" placeholder="Search clipboard" autocomplete="off" />
+            <kbd>Ctrl K</kbd>
+          </label>
+          <div class="utility-actions">
+            <button class="icon-button" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+              <img id="themeIcon" src="./assets/icons/moon.svg" alt="" />
+            </button>
+            <button class="icon-button" id="notificationsButton" title="Notifications" aria-label="Notifications">
+              <img src="./assets/icons/bell.svg" alt="" />
+            </button>
+            <button class="icon-button" id="settingsButton" title="Settings" aria-label="Settings">
+              <img src="./assets/icons/settings.svg" alt="" />
+            </button>
+          </div>
+        </header>
+
+        <main class="page" id="page"></main>
       </section>
-    </main>
+    </div>
+
+    <script src="./app.js"></script>
   </body>
 </html>
