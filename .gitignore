@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+storage/application_data/app_settings.json
+storage/application_data/*.db
+storage/application_data/*.migrated
+storage/clipboard_images/*
+storage/backups/*
+*.log
