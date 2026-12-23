@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Smart Clipboard - a local-first PySide6 desktop clipboard manager."
+    />
+    <title>Smart Clipboard</title>
+    <base href="/Clipboard_Project/" />
+    <link rel="icon" href="./assets/logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="./" aria-label="Smart Clipboard home">
+          <img src="./assets/logo.png" alt="" />
+          <span>Smart Clipboard</span>
+        </a>
+        <a class="github-link" href="https://github.com/Sriram-bathini09/Clipboard_Project">
+          View source
+        </a>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Local-first desktop productivity</p>
+          <h1>Your clipboard, organized.</h1>
+          <p class="lede">
+            Capture, search, categorize, pin, and copy your clipboard history with
+            a fast PySide6 desktop experience.
+          </p>
+          <div class="actions">
+            <a class="primary" href="./#install">Get started</a>
+            <a class="secondary" href="https://github.com/Sriram-bathini09/Clipboard_Project">
+              Open GitHub
+            </a>
+          </div>
+        </div>
+        <div class="preview" aria-label="Smart Clipboard feature preview">
+          <div class="preview-bar">
+            <span></span><span></span><span></span>
+            <b>Smart Clipboard</b>
+          </div>
+          <div class="preview-body">
+            <aside>
+              <i class="active"></i><i></i><i></i><i></i>
+            </aside>
+            <div class="preview-content">
+              <div class="preview-heading"></div>
+              <div class="cards">
+                <div><small>TEXT</small><strong>Project notes</strong><p>Copy and organize frequently used text.</p></div>
+                <div><small>IMAGE</small><strong>Saved image</strong><p>Find visual clipboard items quickly.</p></div>
+                <div><small>LINK</small><strong>Useful URL</strong><p>Keep important links close at hand.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" aria-labelledby="feature-title">
+        <p class="eyebrow">Built for everyday work</p>
+        <h2 id="feature-title">Everything in one focused workspace</h2>
+        <div class="feature-grid">
+          <article><span>01</span><h3>Smart history</h3><p>Automatically capture and categorize text, links, and images.</p></article>
+          <article><span>02</span><h3>Fast actions</h3><p>Search, copy, pin, preview, and delete items without slowing down.</p></article>
+          <article><span>03</span><h3>Your theme</h3><p>Light and dark themes with accessible, polished desktop UI states.</p></article>
+          <article><span>04</span><h3>AI assistance</h3><p>Optional AI requests with explicit confirmation and secure API key storage.</p></article>
+        </div>
+      </section>
+
+      <section class="install" id="install">
+        <div>
+          <p class="eyebrow">Run locally</p>
+          <h2>Desktop application</h2>
+          <p>PySide6 applications do not run inside GitHub Pages. Use these commands to launch the existing Smart Clipboard desktop app.</p>
+        </div>
+        <pre><code>py -m pip install -r requirements.txt
+py main.py</code></pre>
+      </section>
+    </main>
+  </body>
+</html>

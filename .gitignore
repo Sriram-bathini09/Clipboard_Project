@@ -7,3 +7,4 @@ storage/application_data/*.migrated
 storage/clipboard_images/*
 storage/backups/*
 *.log
+dist/
